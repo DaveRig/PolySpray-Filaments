@@ -1,8 +1,8 @@
 {
   "settings": {
     "amazonTags": {
-      "CA": "",
-      "US": ""
+      "CA": "polysprayca-20",
+      "US": "polysprayus-20"
     },
     "partnerLinks": {}
   },
