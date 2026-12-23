@@ -1,0 +1,710 @@
+{
+  "settings": {
+    "amazonTags": {
+      "CA": "",
+      "US": ""
+    },
+    "partnerLinks": {}
+  },
+  "stores": {
+    "bambu-abs": {
+      "parameter": "id",
+      "variants": {
+        "bambu-abs-azure": "46311955202288",
+        "bambu-abs-bambu-green": "46130964955376",
+        "bambu-abs-black": "44183939580144",
+        "bambu-abs-blue": "43115678990576",
+        "bambu-abs-navy-blue": "46311953203440",
+        "bambu-abs-olive": "46311956513008",
+        "bambu-abs-orange": "46130970886384",
+        "bambu-abs-red": "43115678925040",
+        "bambu-abs-silver": "44118341681392",
+        "bambu-abs-tangerine-yellow": "46311958282480",
+        "bambu-abs-white": "44183939776752"
+      }
+    },
+    "bambu-petg-matte": {
+      "parameter": "id",
+      "variants": {
+        "bambu-petg-matte-avocado-green": "775969653804544104",
+        "bambu-petg-matte-baby-blue": "775969653804544080",
+        "bambu-petg-matte-black": "775969653804544032",
+        "bambu-petg-matte-gray": "775969653804544056",
+        "bambu-petg-matte-lime": "775969653804544044",
+        "bambu-petg-matte-pink": "775969653804544068",
+        "bambu-petg-matte-violet": "775969653804544092",
+        "bambu-petg-matte-white": "775969653804544020"
+      }
+    },
+    "bambu-pla-basic": {
+      "parameter": "id",
+      "variants": {
+        "bambu-pla-basic-bambu-green": "44138270228720",
+        "bambu-pla-basic-beige": "43115681972464",
+        "bambu-pla-basic-black": "43886297710832",
+        "bambu-pla-basic-blue": "44106878583024",
+        "bambu-pla-basic-blue-grey": "43115682070768",
+        "bambu-pla-basic-bright-green": "46741147582704",
+        "bambu-pla-basic-bronze": "45421242122480",
+        "bambu-pla-basic-brown": "43115682169072",
+        "bambu-pla-basic-cobalt-blue": "46741152792816",
+        "bambu-pla-basic-cocoa-brown": "565675607147048985",
+        "bambu-pla-basic-cyan": "558065616583475207",
+        "bambu-pla-basic-dark-gray": "46498490843376",
+        "bambu-pla-basic-gold": "45421234356464",
+        "bambu-pla-basic-gray": "44176652173552",
+        "bambu-pla-basic-hot-pink": "565675607147048973",
+        "bambu-pla-basic-indigo-purple": "46741145813232",
+        "bambu-pla-basic-jade-white": "43886297678064",
+        "bambu-pla-basic-light-gray": "46498490810608",
+        "bambu-pla-basic-magenta": "45421069598960",
+        "bambu-pla-basic-maroon-red": "46741142012144",
+        "bambu-pla-basic-mistletoe-green": "558065616583475201",
+        "bambu-pla-basic-orange": "43115681874160",
+        "bambu-pla-basic-pink": "43115682103536",
+        "bambu-pla-basic-pumpkin-orange": "565675607147048967",
+        "bambu-pla-basic-purple": "45421228327152",
+        "bambu-pla-basic-red": "43886297776368",
+        "bambu-pla-basic-silver": "43115682005232",
+        "bambu-pla-basic-sunflower-yellow": "565675607147048961",
+        "bambu-pla-basic-turquoise": "46741145321712",
+        "bambu-pla-basic-yellow": "43115682038000"
+      }
+    },
+    "bambu-pla-matte": {
+      "parameter": "id",
+      "variants": {
+        "bambu-pla-matte-apple-green": "563882858931896347",
+        "bambu-pla-matte-ash-gray": "43887138570480",
+        "bambu-pla-matte-bone-white": "563882858931896329",
+        "bambu-pla-matte-caramel": "563882858931896359",
+        "bambu-pla-matte-charcoal": "43887138504944",
+        "bambu-pla-matte-dark-blue": "45421360218352",
+        "bambu-pla-matte-dark-brown": "45421259915504",
+        "bambu-pla-matte-dark-chocolate": "563882858931896353",
+        "bambu-pla-matte-dark-green": "45421272989936",
+        "bambu-pla-matte-dark-red": "45421267878128",
+        "bambu-pla-matte-desert-tan": "45869359038704",
+        "bambu-pla-matte-grass-green": "43135540035824",
+        "bambu-pla-matte-ice-blue": "43135540134128",
+        "bambu-pla-matte-ivory-white": "43887138537712",
+        "bambu-pla-matte-latte-brown": "43135540068592",
+        "bambu-pla-matte-lemon-yellow": "43135539970288",
+        "bambu-pla-matte-mandarin-orange": "44142377402608",
+        "bambu-pla-matte-marine-blue": "43887138439408",
+        "bambu-pla-matte-nardo-gray": "563882858931896371",
+        "bambu-pla-matte-plum": "563882858931896335",
+        "bambu-pla-matte-sakura-pink": "43135539937520",
+        "bambu-pla-matte-scarlet-red": "43887138472176",
+        "bambu-pla-matte-sky-blue": "563882858931896341",
+        "bambu-pla-matte-terracotta": "563882858931896365"
+      }
+    },
+    "polymaker-matte-pla": {
+      "parameter": "variant",
+      "variants": {
+        "polymaker-matte-pla-arctic-teal": "43631458713657",
+        "polymaker-matte-pla-army-beige": "43631458156601",
+        "polymaker-matte-pla-army-blue": "43631458811961",
+        "polymaker-matte-pla-army-brown": "43631458189369",
+        "polymaker-matte-pla-army-dark-green": "43631458549817",
+        "polymaker-matte-pla-army-light-green": "46258770903097",
+        "polymaker-matte-pla-army-purple": "43631459172409",
+        "polymaker-matte-pla-army-red": "43631459106873",
+        "polymaker-matte-pla-ash-grey": "43631459205177",
+        "polymaker-matte-pla-charcoal-black": "43631458091065",
+        "polymaker-matte-pla-cotton-white": "43631458123833",
+        "polymaker-matte-pla-earth-brown": "43631458222137",
+        "polymaker-matte-pla-electric-indigo": "43631459237945",
+        "polymaker-matte-pla-electric-magenta": "46477330808889",
+        "polymaker-matte-pla-emerald-green": "45410791653433",
+        "polymaker-matte-pla-forest-green": "46266439237689",
+        "polymaker-matte-pla-fossil-grey": "43631458877497",
+        "polymaker-matte-pla-grass-green": "45410789195833",
+        "polymaker-matte-pla-lava-red": "43631459074105",
+        "polymaker-matte-pla-lavender-purple": "43631458910265",
+        "polymaker-matte-pla-lime-green": "43631458517049",
+        "polymaker-matte-pla-lotus-pink": "43631459303481",
+        "polymaker-matte-pla-muted-blue": "43631458844729",
+        "polymaker-matte-pla-muted-green": "43631458648121",
+        "polymaker-matte-pla-muted-mauve": "45410804432953",
+        "polymaker-matte-pla-muted-moss": "46258771984441",
+        "polymaker-matte-pla-muted-purple": "43631458943033",
+        "polymaker-matte-pla-muted-red": "43631459139641",
+        "polymaker-matte-pla-muted-teal": "45410795356217",
+        "polymaker-matte-pla-muted-terracotta": "46258772082745",
+        "polymaker-matte-pla-muted-white": "43631458254905",
+        "polymaker-matte-pla-pastel-banana": "43631458418745",
+        "polymaker-matte-pla-pastel-beige": "45410820685881",
+        "polymaker-matte-pla-pastel-candy": "43631458975801",
+        "polymaker-matte-pla-pastel-coral": "46258772115513",
+        "polymaker-matte-pla-pastel-ice": "43631458746425",
+        "polymaker-matte-pla-pastel-mint": "43631458582585",
+        "polymaker-matte-pla-pastel-peach": "43631458353209",
+        "polymaker-matte-pla-pastel-peanut": "43631458287673",
+        "polymaker-matte-pla-pastel-periwinkle": "43631459270713",
+        "polymaker-matte-pla-pastel-watermelon": "43631459041337",
+        "polymaker-matte-pla-raspberry-blue": "45410790670393",
+        "polymaker-matte-pla-sakura-pink": "43631459008569",
+        "polymaker-matte-pla-sapphire-blue": "43631458779193",
+        "polymaker-matte-pla-savannah-yellow": "43631458484281",
+        "polymaker-matte-pla-seafoam-green": "45410790015033",
+        "polymaker-matte-pla-sky-blue": "43631459336249",
+        "polymaker-matte-pla-sunrise-orange": "43631458385977",
+        "polymaker-matte-pla-sunshine-yellow": "45410788573241",
+        "polymaker-matte-pla-wine-burgundy": "45410791030841",
+        "polymaker-matte-pla-wood-brown": "43631458320441"
+      }
+    },
+    "polymaker-panchroma-pla": {
+      "parameter": "variant",
+      "variants": {
+        "polymaker-panchroma-pla-aqua-blue": "44863271403577",
+        "polymaker-panchroma-pla-azure-blue": "44863271141433",
+        "polymaker-panchroma-pla-beige": "44863271436345",
+        "polymaker-panchroma-pla-black": "44863271731257",
+        "polymaker-panchroma-pla-blue": "44863271764025",
+        "polymaker-panchroma-pla-brown": "44863271338041",
+        "polymaker-panchroma-pla-cold-white": "44863271043129",
+        "polymaker-panchroma-pla-cream": "44863271239737",
+        "polymaker-panchroma-pla-dark-grey": "44863271010361",
+        "polymaker-panchroma-pla-dark-olive-drab": "44863271075897",
+        "polymaker-panchroma-pla-green": "44863271698489",
+        "polymaker-panchroma-pla-grey": "44863271862329",
+        "polymaker-panchroma-pla-jungle-green": "44863271501881",
+        "polymaker-panchroma-pla-lemon-yellow": "44863271305273",
+        "polymaker-panchroma-pla-lime-green": "44863271206969",
+        "polymaker-panchroma-pla-magenta": "44863271174201",
+        "polymaker-panchroma-pla-olive-green": "44863271469113",
+        "polymaker-panchroma-pla-orange": "44863271665721",
+        "polymaker-panchroma-pla-pink": "44863271632953",
+        "polymaker-panchroma-pla-polymaker-teal": "44863271272505",
+        "polymaker-panchroma-pla-purple": "44863271600185",
+        "polymaker-panchroma-pla-red": "44863271796793",
+        "polymaker-panchroma-pla-steel-grey": "44863271829561",
+        "polymaker-panchroma-pla-stone-blue": "44863271370809",
+        "polymaker-panchroma-pla-tan": "44863271108665",
+        "polymaker-panchroma-pla-white": "44863271895097",
+        "polymaker-panchroma-pla-wine-red": "44863271534649",
+        "polymaker-panchroma-pla-yellow": "44863271567417"
+      }
+    },
+    "polymaker-petg": {
+      "packSizes": {
+        "polymaker-petg-clear": "3kg"
+      },
+      "parameter": "variant",
+      "variants": {
+        "polymaker-petg-army-brown": "45588258095161",
+        "polymaker-petg-black": "45079221108793",
+        "polymaker-petg-blue": "45079221272633",
+        "polymaker-petg-clear": "41266031132729",
+        "polymaker-petg-dark-blue": "45079221534777",
+        "polymaker-petg-dark-green": "45079221600313",
+        "polymaker-petg-dark-grey": "45079221338169",
+        "polymaker-petg-dark-purple": "45079221698617",
+        "polymaker-petg-electric-blue": "45079221469241",
+        "polymaker-petg-galaxy-black": "45588258553913",
+        "polymaker-petg-galaxy-blue": "45588259176505",
+        "polymaker-petg-galaxy-dark-grey": "45588259078201",
+        "polymaker-petg-galaxy-red": "45588259504185",
+        "polymaker-petg-green": "45079221436473",
+        "polymaker-petg-grey": "45079221174329",
+        "polymaker-petg-lime": "45079221567545",
+        "polymaker-petg-magenta": "45079221633081",
+        "polymaker-petg-orange": "45079221239865",
+        "polymaker-petg-pink": "45079221665849",
+        "polymaker-petg-purple": "45079221502009",
+        "polymaker-petg-red": "45079221207097",
+        "polymaker-petg-silver": "45079221403705",
+        "polymaker-petg-teal": "45079221370937",
+        "polymaker-petg-white": "45079221141561",
+        "polymaker-petg-yellow": "45079221305401"
+      }
+    },
+    "polymaker-polylite-abs": {
+      "parameter": "variant",
+      "variants": {
+        "polymaker-polylite-abs-black": "39574342762553",
+        "polymaker-polylite-abs-blue": "39574342565945",
+        "polymaker-polylite-abs-dark-grey": "40626872221753",
+        "polymaker-polylite-abs-dark-purple": "41590530146361",
+        "polymaker-polylite-abs-gold": "41007750119481",
+        "polymaker-polylite-abs-green": "39574342631481",
+        "polymaker-polylite-abs-grey": "39574342697017",
+        "polymaker-polylite-abs-light-blue": "40626872188985",
+        "polymaker-polylite-abs-lime": "40626872156217",
+        "polymaker-polylite-abs-natural": "42919123976249",
+        "polymaker-polylite-abs-orange": "39574342467641",
+        "polymaker-polylite-abs-pink": "40626872123449",
+        "polymaker-polylite-abs-purple": "39574342500409",
+        "polymaker-polylite-abs-red": "39574342664249",
+        "polymaker-polylite-abs-teal": "39574342434873",
+        "polymaker-polylite-abs-white": "39574342729785",
+        "polymaker-polylite-abs-yellow": "39574342598713"
+      }
+    },
+    "sunlu-abs": {
+      "parameter": "variant",
+      "regions": {
+        "AU": "Australia",
+        "CA": "Canada",
+        "EU": "Europe",
+        "US": "USA"
+      },
+      "url": "https://store.sunlu.com/products/over-6kg-bundle-sale-abs-filament-1kg-roll",
+      "variants": {
+        "sunlu-abs-beige": {
+          "AU": "53031903396122",
+          "CA": "53031903199514",
+          "EU": "53031903002906",
+          "US": "53031902806298"
+        },
+        "sunlu-abs-black": {
+          "AU": "44335513796890",
+          "CA": "44335513469210",
+          "EU": "44335511208218",
+          "US": "44335512191258"
+        },
+        "sunlu-abs-coffee-brown": {
+          "EU": "52674843967770",
+          "US": "53031907787034"
+        },
+        "sunlu-abs-cyan": {
+          "AU": "53031903527194",
+          "CA": "53031903330586",
+          "EU": "53031903133978",
+          "US": "53031902937370"
+        },
+        "sunlu-abs-gold": {
+          "AU": "53031903461658",
+          "CA": "53031903265050",
+          "EU": "53031903068442",
+          "US": "53031902871834"
+        },
+        "sunlu-abs-green": {
+          "AU": "52576361939226",
+          "CA": "52576361840922",
+          "EU": "52576362037530",
+          "US": "52576361742618"
+        },
+        "sunlu-abs-grey": {
+          "AU": "52393699868954",
+          "EU": "50270854807834",
+          "US": "50716034924826"
+        },
+        "sunlu-abs-klein-blue": {
+          "AU": "52393699934490",
+          "CA": "52483156771098",
+          "EU": "50270855495962",
+          "US": "50716034990362"
+        },
+        "sunlu-abs-magenta": {
+          "AU": "53031903559962",
+          "CA": "53031903363354",
+          "EU": "53031903166746",
+          "US": "53031902970138"
+        },
+        "sunlu-abs-olive-green": {
+          "EU": "52674848882970",
+          "US": "53031907819802"
+        },
+        "sunlu-abs-red": {
+          "AU": "52393699901722",
+          "CA": "52483156738330",
+          "EU": "50270855168282",
+          "US": "50716034957594"
+        },
+        "sunlu-abs-silver": {
+          "AU": "53031903494426",
+          "CA": "53031903297818",
+          "EU": "53031903101210",
+          "US": "53031902904602"
+        },
+        "sunlu-abs-sunny-orange": {
+          "AU": "52576361971994",
+          "CA": "52576361873690",
+          "EU": "52576362070298",
+          "US": "52576361775386"
+        },
+        "sunlu-abs-white": {
+          "AU": "44335529099546",
+          "CA": "44335529066778",
+          "EU": "44335529001242",
+          "US": "44335529034010"
+        },
+        "sunlu-abs-yellow": {
+          "AU": "52576361906458",
+          "CA": "52576361808154",
+          "EU": "52576362004762",
+          "US": "52576361709850"
+        }
+      }
+    },
+    "sunlu-matte-pla": {
+      "parameter": "variant",
+      "regions": {
+        "AU": "Australia",
+        "CA": "Canada",
+        "EU": "Europe",
+        "US": "USA"
+      },
+      "url": "https://store.sunlu.com/products/over-6kg-bulk-sale-pla-matte-filament-neatly-wound-filament",
+      "variants": {
+        "sunlu-matte-pla-black": {
+          "AU": "46963146555674",
+          "CA": "46867405406490",
+          "EU": "50079870026010",
+          "US": "44162575237402"
+        },
+        "sunlu-matte-pla-clay": {
+          "EU": "50079870386458",
+          "US": "50714767261978"
+        },
+        "sunlu-matte-pla-green": {
+          "AU": "50810453885210",
+          "EU": "50079870222618",
+          "US": "47517544743194"
+        },
+        "sunlu-matte-pla-grey": {
+          "AU": "46963146621210",
+          "CA": "46867405472026",
+          "EU": "50079870091546",
+          "US": "44162575302938"
+        },
+        "sunlu-matte-pla-klein-blue": {
+          "AU": "46963146850586",
+          "CA": "46867405537562",
+          "EU": "51645056712986",
+          "US": "44162575335706"
+        },
+        "sunlu-matte-pla-lavender-purple": {
+          "AU": "51580225552666",
+          "CA": "51556507615514",
+          "EU": "50079870320922",
+          "US": "48651419975962"
+        },
+        "sunlu-matte-pla-ocean-blue": {
+          "AU": "51291931935002",
+          "CA": "51291932000538",
+          "EU": "51291931869466",
+          "US": "51291931803930"
+        },
+        "sunlu-matte-pla-olive-green": {
+          "US": "45621433073946"
+        },
+        "sunlu-matte-pla-pink": {
+          "EU": "50079870353690",
+          "US": "49031062552858"
+        },
+        "sunlu-matte-pla-red": {
+          "AU": "46963146653978",
+          "CA": "46867405504794",
+          "EU": "50079870124314",
+          "US": "44162575368474"
+        },
+        "sunlu-matte-pla-sprout-green": {
+          "AU": "51291931967770",
+          "CA": "51291932033306",
+          "EU": "51291931902234",
+          "US": "51291931836698"
+        },
+        "sunlu-matte-pla-sunny-orange": {
+          "AU": "51580222800154",
+          "CA": "51556507123994",
+          "US": "50714768146714"
+        },
+        "sunlu-matte-pla-white": {
+          "AU": "46963146588442",
+          "CA": "46867405439258",
+          "EU": "50079870058778",
+          "US": "44162575270170"
+        },
+        "sunlu-matte-pla-yellow": {
+          "EU": "51746544877850",
+          "US": "53379382116634"
+        }
+      }
+    },
+    "sunlu-petg": {
+      "parameter": "variant",
+      "regions": {
+        "AU": "Australia",
+        "CA": "Canada",
+        "EU": "Europe",
+        "US": "USA"
+      },
+      "url": "https://store.sunlu.com/products/over-6kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg-roll",
+      "variants": {
+        "sunlu-petg-beige": {
+          "CA": "51251041894682",
+          "EU": "51251040649498",
+          "US": "51251041272090"
+        },
+        "sunlu-petg-black": {
+          "AU": "43728648438042",
+          "CA": "44863576736026",
+          "EU": "43728647946522",
+          "US": "43728647618842"
+        },
+        "sunlu-petg-bone-white": {
+          "CA": "51251041632538",
+          "EU": "51251040387354",
+          "US": "51251041009946"
+        },
+        "sunlu-petg-ceramic": {
+          "CA": "51251041599770",
+          "EU": "51251040354586",
+          "US": "51251040977178"
+        },
+        "sunlu-petg-coffee-brown": {
+          "CA": "51251041730842",
+          "EU": "51251040485658",
+          "US": "51251041108250"
+        },
+        "sunlu-petg-cyan": {
+          "CA": "51251041796378",
+          "EU": "51251040551194",
+          "US": "51251041173786"
+        },
+        "sunlu-petg-green": {
+          "AU": "43728648405274",
+          "CA": "51566971912474",
+          "EU": "43728647913754",
+          "US": "43728647586074"
+        },
+        "sunlu-petg-grey": {
+          "AU": "43728648241434",
+          "CA": "44863576801562",
+          "EU": "43728647717146",
+          "US": "43728647422234"
+        },
+        "sunlu-petg-klein-blue": {
+          "AU": "43728648306970",
+          "CA": "51566967456026",
+          "EU": "43728647815450",
+          "US": "43728647487770"
+        },
+        "sunlu-petg-lavender-purple": {
+          "CA": "51251041829146",
+          "EU": "51251040583962",
+          "US": "51251041206554"
+        },
+        "sunlu-petg-magenta": {
+          "CA": "51251041861914",
+          "EU": "51251040616730",
+          "US": "51251041239322"
+        },
+        "sunlu-petg-midnight": {
+          "CA": "51251041665306",
+          "EU": "51251040420122",
+          "US": "51251041042714"
+        },
+        "sunlu-petg-oak": {
+          "CA": "51251041927450",
+          "EU": "51251040682266",
+          "US": "51251041304858"
+        },
+        "sunlu-petg-olive-green": {
+          "CA": "51645142171930",
+          "EU": "50890863247642",
+          "US": "51291962605850"
+        },
+        "sunlu-petg-red": {
+          "AU": "43728648372506",
+          "EU": "43728647880986",
+          "US": "43728647553306"
+        },
+        "sunlu-petg-roasted-chestnut": {
+          "CA": "51251041698074",
+          "EU": "51251040452890",
+          "US": "51251041075482"
+        },
+        "sunlu-petg-sunny-orange": {
+          "CA": "51566920696090",
+          "EU": "50890855285018",
+          "US": "51291964506394"
+        },
+        "sunlu-petg-vivid-yellow": {
+          "CA": "51251041763610",
+          "EU": "51251040518426",
+          "US": "51251041141018"
+        },
+        "sunlu-petg-white": {
+          "AU": "43728648274202",
+          "CA": "44863576768794",
+          "EU": "43728647782682",
+          "US": "43728647455002"
+        },
+        "sunlu-petg-yellow": {
+          "AU": "50810397360410",
+          "CA": "51575868522778",
+          "EU": "52312561451290",
+          "US": "51291960836378"
+        }
+      }
+    },
+    "sunlu-pla": {
+      "parameter": "variant",
+      "regions": {
+        "AU": "Australia",
+        "CA": "Canada",
+        "EU": "Europe",
+        "US": "USA"
+      },
+      "url": "https://store.sunlu.com/products/over-6kg-of-pla-pla-meta-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer",
+      "variants": {
+        "sunlu-pla-beige": {
+          "CA": "45792205046042",
+          "EU": "50079869239578",
+          "US": "39924203225174"
+        },
+        "sunlu-pla-black": {
+          "AU": "44560576381210",
+          "CA": "40114109317206",
+          "EU": "50079868944666",
+          "US": "39924203061334"
+        },
+        "sunlu-pla-bone-white": {
+          "AU": "52120238424346",
+          "EU": "50751425511706",
+          "US": "50707151421722"
+        },
+        "sunlu-pla-ceramic": {
+          "EU": "50751425544474",
+          "US": "50707150471450"
+        },
+        "sunlu-pla-coffee-brown": {
+          "EU": "50403695886618",
+          "US": "50315909464346"
+        },
+        "sunlu-pla-cream-yellow": {
+          "EU": "53634230026522",
+          "US": "53634184511770"
+        },
+        "sunlu-pla-cyan": {
+          "EU": "50403691331866",
+          "US": "40115907330134"
+        },
+        "sunlu-pla-earth-green": {
+          "AU": "53589302083866",
+          "CA": "53589309554970",
+          "EU": "52884616937754",
+          "US": "52884640432410"
+        },
+        "sunlu-pla-green": {
+          "AU": "45470437769498",
+          "CA": "45792185450778",
+          "EU": "50079869468954",
+          "US": "39924203159638"
+        },
+        "sunlu-pla-grey": {
+          "AU": "39961688670294",
+          "CA": "40114109415510",
+          "EU": "50079869010202",
+          "US": "39924203257942"
+        },
+        "sunlu-pla-klein-blue": {
+          "AU": "45470436688154",
+          "CA": "40114109448278",
+          "EU": "50079869534490",
+          "US": "40003709206614"
+        },
+        "sunlu-pla-lavender-purple": {
+          "AU": "50532962959642",
+          "CA": "45792237551898",
+          "EU": "50079869501722",
+          "US": "45450868818202"
+        },
+        "sunlu-pla-lemon-yellow": {
+          "AU": "50532961157402",
+          "EU": "50079869174042",
+          "US": "44560689660186"
+        },
+        "sunlu-pla-lilac": {
+          "EU": "53634230059290",
+          "US": "53634184544538"
+        },
+        "sunlu-pla-magenta": {
+          "AU": "52120238326042",
+          "EU": "50079869272346",
+          "US": "45792294076698"
+        },
+        "sunlu-pla-midnight": {
+          "EU": "50751425413402",
+          "US": "50707213123866"
+        },
+        "sunlu-pla-nude-pink": {
+          "AU": "53634237301018",
+          "CA": "53634226553114",
+          "EU": "53634230092058",
+          "US": "53634184577306"
+        },
+        "sunlu-pla-oak": {
+          "EU": "50751425675546",
+          "US": "50707218006298"
+        },
+        "sunlu-pla-olive-green": {
+          "AU": "50532962402586",
+          "EU": "50403693396250",
+          "US": "50315907727642"
+        },
+        "sunlu-pla-pastel-blue": {
+          "EU": "52884631027994",
+          "US": "52884640366874"
+        },
+        "sunlu-pla-peach-pink": {
+          "EU": "52884635353370",
+          "US": "52884640399642"
+        },
+        "sunlu-pla-pistachio-green": {
+          "AU": "53589302018330",
+          "CA": "53589309489434",
+          "EU": "52884622672154",
+          "US": "52884640301338"
+        },
+        "sunlu-pla-plum-purple": {
+          "AU": "53634237268250",
+          "CA": "53634226520346",
+          "EU": "53634229993754",
+          "US": "53634178842906"
+        },
+        "sunlu-pla-red": {
+          "AU": "45470436065562",
+          "CA": "40114109382742",
+          "EU": "50079869370650",
+          "US": "39924203126870"
+        },
+        "sunlu-pla-sage-green": {
+          "AU": "53589302051098",
+          "CA": "53589309522202",
+          "EU": "52884627357978",
+          "US": "52884640334106"
+        },
+        "sunlu-pla-sakura-pink": {
+          "EU": "50079869141274",
+          "US": "45450900242714"
+        },
+        "sunlu-pla-sunny-orange": {
+          "EU": "50079869108506",
+          "US": "45450933764378"
+        },
+        "sunlu-pla-vivid-yellow": {
+          "EU": "50751425577242",
+          "US": "50707215778074"
+        },
+        "sunlu-pla-white": {
+          "AU": "39961688440918",
+          "CA": "40114109349974",
+          "EU": "50079868977434",
+          "US": "39924203094102"
+        },
+        "sunlu-pla-yellow": {
+          "EU": "50079869403418",
+          "US": "39924203290710"
+        }
+      }
+    }
+  },
+  "version": 1
+}
